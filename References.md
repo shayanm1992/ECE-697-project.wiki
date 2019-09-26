@@ -8,13 +8,15 @@ References
 
 [4] Martínez-Villaseñor, Lourdes, et al. "UP-fall detection dataset: a multimodal approach." Sensors 19.9 (2019).
 
-[4] Casilari, Eduardo, José-Antonio Santoyo-Ramón, and José-Manuel Cano-García. "Analysis of public datasets for wearable 
-fall detection systems." Sensors 17.7 (2017).
 [5] https://sites.google.com/up.edu.mx/har-up/
 
-[5] https://github.com/chizhanyuefeng/Realtime-Fall-Detection-for-RNN
+[6] Casilari, Eduardo, José-Antonio Santoyo-Ramón, and José-Manuel Cano-García. "Analysis of public datasets for wearable 
+fall detection systems." Sensors 17.7 (2017).
 
-[6] https://github.com/SINTEF-SIT/project_gravity
+[7] https://github.com/chizhanyuefeng/Realtime-Fall-Detection-for-RNN
 
+[8] https://github.com/SINTEF-SIT/project_gravity
 
-[1] Chakraborty, Anirban, et al. "Adversarial attacks and defenses: A survey." arXiv preprint arXiv:1810.00069 (2018).
+[9] Chakraborty, Anirban, et al. "Adversarial attacks and defenses: A survey." arXiv preprint arXiv:1810.00069 (2018).
+
+[10] Khan, Shehroz S., Jacob Nogas, and Alex Mihailidis. "Spatio-Temporal Adversarial Learning for Detecting Unseen Falls." arXiv preprint arXiv:1905.07817 (2019).
