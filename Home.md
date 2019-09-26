@@ -1,1 +1,4 @@
-Welcome to the ECE-697-project wiki!
+#*Project Title* 
+Non-detectable security exploits in healthcare
+**_Abstract_**
+The deployment of embedded systems in military, healthcare, and commercial environments has seen a considerable surge in recent years. This has opened the door for adversarial parties to exploit security vulnerabilities of these systems to inject malicious processes to degrade their performance, modify their functionality, or extract sensitive data. The current project explores various possible attacks targetting a human fall detection system. The target system utilizes sensory data from a smartwatch to detect the action of human falling using machine learning algorithms. We will explore attacks  
