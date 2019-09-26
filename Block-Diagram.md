@@ -1,0 +1,1 @@
+Below you can find a rough block diagram of the project.
