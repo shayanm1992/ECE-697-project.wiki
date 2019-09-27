@@ -1,9 +1,7 @@
-Below you can find the block diagram of the operations done during the course of this project.
+Below you can find the rough block diagram of the operations done during the course of this project.
 
-1- Evasion attack
+![](https://github.com/shayanm1992/ECE-697-project/blob/master/fall_detection.jpg)
 
 
-
-2- Injection attack
 
 
